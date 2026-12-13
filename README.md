@@ -32,5 +32,8 @@ Cosem
    - Kth_Largest_Heap (Tìm phần tử lớn thứ K bằng Heap)
 
    - Knapsack_DP (Bài toán cái túi 0-1 Quy hoạch động)
+6. Bài giữa kì
+   - CÂU 3: THUẬT TOÁN SẮP XẾP TIMSORT
+   - 
 
 
